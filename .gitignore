@@ -13,3 +13,4 @@ scrape.py
 *.log
 results/
 logs/
+*.xlsx
